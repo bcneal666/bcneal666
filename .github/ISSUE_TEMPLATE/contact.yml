@@ -13,7 +13,7 @@ body:
       label: What do you need?
       options:
         - AI agent / LLM app
-        - MCP tooling or integration
+        - MCP server or integration
         - Full-stack web app (Next.js / TypeScript)
         - Smart contract (Solidity)
         - Something else

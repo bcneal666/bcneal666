@@ -37,7 +37,7 @@
     'monospace' is invalid CSS there — pass a real face like Courier New.
   matrix.svg is ours, committed to this repo, precisely so no third party can
     break it again. Edit the file itself; the rules live in its header comment.
-  assets/h-*.svg are the static ">_" section headings, downloaded once from
+  assets/h-*.svg are the static ">_" section headings (six: whoami, man hire, selected-work, stack, snake, footer), downloaded once from
     readme-typing-svg (duration=1, so they never animate anyway) and committed for
     the same reason as matrix.svg. The font is already inlined, so they are
     self-contained. Regenerate by re-downloading with a new `lines=` value, then
@@ -77,18 +77,32 @@
 
 <img alt="whoami" src="https://raw.githubusercontent.com/bcneal666/bcneal666/main/assets/h-whoami.svg">
 
-- 🤖 **AI agents / LLM apps engineer.** I build agent and LLM products end to end — the model plumbing and the web app in front of it.
-- 🧰 **What I build:** LLM agents, MCP tools and chat-bot backends, with Next.js + TypeScript front-ends and Node/MongoDB back-ends.
-- 🧠 **Currently working on** LINE AI bots, agent tooling and a Claude Code workflow.
-- ⛓️ **Web3 on the side:** Solidity contracts with Hardhat and mocha tests.
-- 📍 **Taiwan (UTC+8)** · remote-friendly · replies within 24h.
-- 💼 **Available for freelance and contract work** — [open a project inquiry](https://github.com/bcneal666/bcneal666/issues/new?template=contact.yml).
+- **AI agents & LLM apps, end to end** — model plumbing, tool calling over MCP, and the Next.js app in front of it.
+- **Now:** LINE AI bots, agent tooling, and a heavily customised Claude Code workflow.
+- **Also:** Solidity contracts (Hardhat + mocha) when a project needs on-chain logic.
+- **Taiwan, UTC+8** · remote · replies within 24h.
+
+<img alt="man hire" src="https://raw.githubusercontent.com/bcneal666/bcneal666/main/assets/h-services.svg">
+
+**What I can build**
+
+- AI agent / LLM app — tool calling, retrieval, chat-bot backends
+- MCP server or integration — your API or data, exposed to Claude and other agents
+- Full-stack web app — Next.js + TypeScript, Node/MongoDB
+- Smart contract — Solidity with Hardhat tests
+
+**How I work**
+
+- Scoped milestones, fixed up front
+- Weekly async updates, no meetings required
+- You own the repo from day one
+- Handover docs included
 
 <img alt="ls ~/selected-work" src="https://raw.githubusercontent.com/bcneal666/bcneal666/main/assets/h-selected-work.svg">
 
-- **[.claude](https://github.com/bcneal666/.claude)** — My global Claude Code setup: custom skills, slash commands, hooks and a statusline. &nbsp;`Claude Code`&nbsp;`AI agents`&nbsp;`Hooks`&nbsp;`Skills`
-- **[herdr-phosphor](https://github.com/bcneal666/herdr-phosphor)** — Phosphor-green hacker theme, layouts, sidebar/tab mods and shortcuts for the Herdr terminal workspace. &nbsp;`Theme`&nbsp;`JavaScript`&nbsp;`Terminal`
-- **[nvim](https://github.com/bcneal666/nvim)** — LazyVim-based Neovim config with blink.cmp, the Cyberdream theme and a full web-dev LSP stack, synced across Windows and a Linux VPS. &nbsp;`Neovim`&nbsp;`Lua`&nbsp;`LSP`
+- **[.claude](https://github.com/bcneal666/.claude)** — Claude Code as an agent platform: 11 custom skills, 3 hooks, 2 subagents and a statusline, used daily. &nbsp;`AI agents`&nbsp;`MCP`&nbsp;`Hooks`&nbsp;`Skills`
+- **[herdr-phosphor](https://github.com/bcneal666/herdr-phosphor)** — Phosphor-green theme, layouts and mods for the Herdr terminal workspace. &nbsp;`Tooling`&nbsp;`JavaScript`
+- **[nvim](https://github.com/bcneal666/nvim)** — LazyVim setup with blink.cmp and a full web-dev LSP stack, synced across Windows and Linux. &nbsp;`Tooling`&nbsp;`Lua`
 
 <img alt="cat stack.txt" src="https://raw.githubusercontent.com/bcneal666/bcneal666/main/assets/h-stack.svg">
 
@@ -104,6 +118,8 @@
 <img alt="Snake game animation eating the bcneal666 contribution graph" src="https://raw.githubusercontent.com/bcneal666/bcneal666/output/snake.svg" />
 
 <div align="center">
+
+<a href="https://github.com/bcneal666/bcneal666/issues/new?template=contact.yml"><img alt="Hire me — open a project inquiry" src="https://img.shields.io/badge/HIRE_ME-0D1117?style=for-the-badge&logo=github&logoColor=00FF00&labelColor=0D1117"></a>
 
 <img alt="connection closed — thanks for scrolling" src="https://raw.githubusercontent.com/bcneal666/bcneal666/main/assets/h-footer.svg">
 
